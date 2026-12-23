@@ -1,0 +1,114 @@
+[
+  {
+    "id": "library",
+    "name": "Library",
+    "building": "Chemical",
+    "floor": "2nd Floor",
+    "category": "Library",
+    "description": "The campus library is located in the Chemical Building on the second floor."
+  },
+  {
+    "id": "admin",
+    "name": "Administration Office",
+    "building": "Electrical",
+    "floor": "Ground Floor",
+    "category": "Administration",
+    "description": "Administration Office is located on the ground floor of the Electrical Building."
+  },
+  {
+    "id": "principal",
+    "name": "Principal's Office",
+    "building": "Electrical",
+    "floor": "Ground Floor",
+    "category": "Principal Office",
+    "description": "Principal's Office is on the right side of the Electrical Building ground floor."
+  },
+  {
+    "id": "electrical",
+    "name": "Electrical Department",
+    "building": "Electrical",
+    "floor": "Multiple Floors",
+    "category": "Department Office",
+    "description": "Electrical Department facilities are located in the Electrical Building."
+  },
+  {
+    "id": "mechanical",
+    "name": "Mechanical Department",
+    "building": "Mechanical",
+    "floor": "Multiple Floors",
+    "category": "Department Office",
+    "description": "Mechanical Department facilities are located in the Mechanical Building."
+  },
+  {
+    "id": "chemical",
+    "name": "Chemical Department",
+    "building": "Chemical",
+    "floor": "Multiple Floors",
+    "category": "Department Office",
+    "description": "Chemical Department facilities are located in the Chemical Building."
+  },
+  {
+    "id": "elabs",
+    "name": "Electrical Labs",
+    "building": "Electrical",
+    "floor": "2nd Floor",
+    "category": "Laboratory",
+    "description": "Electrical laboratories are on the second floor of the Electrical Building."
+  },
+  {
+    "id": "mlabs",
+    "name": "Mechanical Labs",
+    "building": "Mechanical",
+    "floor": "2nd Floor",
+    "category": "Laboratory",
+    "description": "Mechanical laboratories are in the Mechanical Building."
+  },
+  {
+    "id": "clabs",
+    "name": "Chemical Labs",
+    "building": "Chemical",
+    "floor": "Ground Floor",
+    "category": "Laboratory",
+    "description": "Chemical laboratories are located on the ground floor of the Chemical Building."
+  },
+  {
+    "id": "classrooms",
+    "name": "Classrooms",
+    "building": "Electrical",
+    "floor": "1st Floor",
+    "category": "Classroom",
+    "description": "Classrooms are located on the first floor of the Electrical Building."
+  },
+  {
+    "id": "washrooms",
+    "name": "Washrooms",
+    "building": "Chemical",
+    "floor": "Ground Floor",
+    "category": "Washroom",
+    "description": "Washrooms are on the ground floor/right-side area and follow the campus department layout."
+  },
+  {
+    "id": "parking",
+    "name": "Parking",
+    "building": "Campus",
+    "floor": "Ground Level",
+    "category": "Parking",
+    "description": "Campus parking is located near the main campus access area."
+  },
+  {
+    "id": "medical",
+    "name": "Medical Room",
+    "building": "Electrical",
+    "floor": "Ground Floor",
+    "category": "Medical Room",
+    "description": "The medical room is available on the Electrical Building ground floor."
+  },
+  {
+    "id": "entrance",
+    "name": "Main Entrance",
+    "building": "Campus",
+    "floor": "Ground Level",
+    "category": "Other",
+    "description": "The main entrance is the primary campus entry point."
+  }
+]
